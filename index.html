@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>meperdonassiteefalladotepidoperdondelaunik</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 80px 15px;
+    background: #B04B3A;
+    font-family: Georgia, serif;
+    color: #49352f;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    position: relative;
+    max-width: 760px;
+    margin: 55px auto 0;
+}
+
+/* HOJA */
+.papel {
+    position: relative;
+    background-color: #fffdf3;
+    padding: 100px 55px 45px 75px;
+    min-height: 700px;
+    box-shadow: 5px 8px 18px #682b2580;
+
+    background-image:
+    linear-gradient(
+        to right,
+        transparent 48px,
+        #dc9696 49px,
+        transparent 50px
+    ),
+    repeating-linear-gradient(
+        transparent 0px,
+        transparent 31px,
+        #b8c9d4 32px,
+        transparent 33px
+    );
+}
+
+/* LETRAS PNG */
+.letras {
+    position: absolute;
+    top: -65px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    z-index: 3;
+}
+
+.letras img {
+    width: 185px;
+    height: 185px;
+    object-fit: contain;
+    filter: drop-shadow(2px 4px 3px #542b2560);
+}
+
+.letras img:nth-child(even) {
+    transform: rotate(5deg);
+}
+
+.letras img:nth-child(odd) {
+    transform: rotate(-5deg);
+}
+
+/* LLAVERO */
+.llavero {
+    position: absolute;
+    width: 105px;
+    right: -400px;
+    top: -250px;
+    transform-origin: top center;
+    animation: balanceo 2.5s ease-in-out infinite alternate;
+    z-index: 4;
+}
+
+.llavero img {
+    width: 300%;
+}
+
+@keyframes balanceo {
+    from { transform: rotate(-12deg); }
+    to { transform: rotate(12deg); }
+}
+
+/* TITULO */
+h1 {
+    text-align: center;
+    color: #9f493c;
+    font-size: 28px;
+    margin-bottom: 45px;
+}
+
+/* SECCIONES DE TEXTO E IMAGEN */
+.seccion {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 35px 0;
+}
+
+.seccion img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    padding: 6px;
+    background: white;
+    box-shadow: 2px 3px 8px #6d4c4070;
+    flex-shrink: 0;
+}
+
+.seccion p {
+    font-size: 16px;
+    line-height: 32px;
+    text-align: justify;
+    margin: 0;
+}
+
+/* FINAL */
+.final {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.frase {
+    font-size: 23px;
+    font-style: italic;
+    color: #9f493c;
+    line-height: 1.5;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.botones a {
+    text-decoration: none;
+    background: #B04B3A;
+    color: #fffdf3;
+    padding: 12px 35px;
+    border-radius: 5px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.botones a:hover {
+    background: #77372e;
+    transform: translateY(-3px);
+}
+
+/* MUSICA */
+.music-player {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10;
+}
+
+.music-player button {
+    background: #fffdf3;
+    color: #B04B3A;
+    border: 1px solid #873b30;
+    padding: 12px 18px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 #77372e;
+}
+
+/* CELULARES */
+@media (max-width: 850px) {
+    .llavero {
+        right: -10px;
+        top: -100px;
+        width: 200px;
+    }
+}
+
+@media (max-width: 550px) {
+    .papel {
+        padding: 90px 20px 35px 48px;
+    }
+
+    .letras {
+        top: -45px;
+        gap: 4px;
+    }
+
+    .letras img {
+        width: 58px;
+        height: 58px;
+    }
+
+    .llavero {
+        width: 500px;
+        right: 18px;
+        top: 85px;
+    }
+
+    .seccion {
+        gap: 10px;
+    }
+
+    .seccion img {
+        width: 115px;
+        height: 130px;
+    }
+
+    .seccion p {
+        font-size: 13px;
+        line-height: 25px;
+    }
+
+    .frase {
+        font-size: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- LETRAS PNG: ROI + CORAZON -->
+    <div class="letras">
+        <img src="img/r.png" alt="R">
+        <img src="img/o.png" alt="O">
+        <img src="img/i.png" alt="I">
+        <img src="img/corazon.png" alt="Corazón">
+    </div>
+
+    <!-- LLAVERO -->
+    <div class="llavero">
+        <img src="img/llavero.png" alt="Llavero">
+    </div>
+
+    <!-- HOJA -->
+    <main class="papel">
+
+        <h1>Querido roro:</h1>
+
+        <!-- PRIMERA FOTO Y TEXTO -->
+        <div class="seccion">
+
+            <img src="img/foto1.jpeg" alt="mordida">
+
+            <p>
+               Ola, seguramente ya sabes por qué estamos aquí, no se que tanto te guste abordar esto como lo estoy haciendo,
+               sé también que no hay una manera limpia de remediar las cosas que pasaron por alguna u otra, él pasado como a ti es algo de lo que nunca me sentiré orgullosa y            gracias a ti, mucho menos apegada, pero me dolió mucho el saber todo hasta este momento y no poder hacer nada, ni haber podido hacer nada en su momento, se que no te gusta pensar en eso tanto como a mi tampoco, pero tan solo me gustaría poder hacer algo para quitarte el mal sabor de boca, se también que de alguna forma no puede cambiar mucho digo, no es algo que pueda arreglar así solamente haciendo lo mínimo porque se siente muy premio de compensación, no sé si te guste pero espero al menos que lo aprecies por el tiempo que me tomo decidir hacer esto, se que justo ahora estas enojado, y se es algo que vas a pensar siempre, pero no sabes lo que me gustaría que no fuera así, me hubiera gustado tanto que todo fuera diferente a esto, nunca fui buena pensando en que mis acciones podían llegar a algo hasta que te conocí, y espero sea algo que entiendas, también quiero que sepas que todo lo que hago para ti lo hago con todo el corazón en las manos, nunca pensé el poder decir de nuevo que hago esto a corazón abierto, pero siempre pensé que el amor no se debía dar de otra manera, me preocupo por lo que tu sientes y me preocupo de más por lo que has sentido antes, creo que eso lo sabes de antemano, pero no tiene por qué ser algo malo, ayer me dijiste que te hacía sentir amado el hecho de que me doliera tanto lo que pasó y creo que eso es algo lindo, el saber que no solo yo te tengo que afectar a ti, sino que tú me afectas a mí como si lo que tu sintieras lo sintiera de la misma forma.
+            </p>
+
+        </div>
+
+        <!-- SEGUNDA FOTO Y TEXTO -->
+        <div class="seccion">
+
+            <p>
+               Me pone un poco mal que siempre tengas que ser tu el que recibe los golpes, porque rodri, yo fui hecha para eso, pero también fui hecha para ti y no me gusta dañar a mi persona favorita, porque sé que se siente ser quien espera del otro lado de la carretera, del otro lado del teléfono, y yo siempre te he querido tanto que me destroza el pensar que en algún momento te he hecho pasar cosas que yo preferiría estar muerta antes de volver a sentir, haría lo que fuera por verte sonreír y más que eso, verte sonriéndome a mí, espero que puedas borrar esto en algún momento y que sepas que aunque sé que no fue totalmente mi culpa lo tendré presente, se siente como cuando le cortaba el pelo a mis muñecas y después me ponía a llorar porque se veían feas calvas y ya no podía regresar para no hacerlas ver feas y me sentía tan inútil.
+de todas maneras me gustaría crearte un panorama mejor, porque antes de ser mi pequeño esposo, fuiste mi mejor amigo, la persona que me escuchó sin esperar nada a cambio, la única persona que realmente quería que me quedara, la única persona en quererme, y exactamente sé que eso es tan especial que ni siquiera se podría llegar a comprender con solo palabras, quiero que sepas que siempre fue mutuo, y que lo siento demasiado:(
+            </p>
+
+            <img src="img/foto2.jpeg" alt="roro donde las rameras :0">
+
+        </div>
+
+        <!-- PREGUNTA FINAL -->
+        <div class="final">
+
+            <p class="frase">
+                ¿Me dejarías volver a escribir esa historia?
+            </p>
+
+            <div class="botones">
+                <a href="chim.html">chim </a>
+                <a href="ñom.html">ñom </a>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- REPRODUCTOR -->
+<div class="music-player">
+
+    <audio id="musica" loop>
+        <source src="img/musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" onclick="toggleMusic()">
+        ♡ PLAY MUSIC
+    </button>
+
+</div>
+
+<script>
+const musica = document.getElementById("musica");
+const boton = document.getElementById("musicBtn");
+
+function toggleMusic() {
+    if (musica.paused) {
+        musica.play();
+        boton.innerHTML = "PAUSE";
+    } else {
+        musica.pause();
+        boton.innerHTML = "PLAY";
+    }
+}
+</script>
+
+</body>
+</html>
